@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./styles/global.css";
+import GoogleAnalytics from "./GoogleAnalytics";
 
 export const metadata: Metadata = {
 	metadataBase: new URL("https://heresthething.life"),
@@ -75,6 +76,7 @@ export default function RootLayout({
 				) : null}
 			</head>
 			<body className="bg-gray-200 text-black flex flex-col min-h-screen">
+				<GoogleAnalytics />
 				{children}
 			</body>
 		</html>
